@@ -23,7 +23,7 @@ export function ZowskyLogo({ size = 'md' }: ZowskyLogoProps) {
         />
       </span>
 
-      <span className={textClass}>ZowSky</span>
+      <span className={textClass}>ZowSky &trade;</span>
     </span>
   );
 }
