@@ -1,0 +1,6 @@
+{
+  "name": "Zowsky — Software House",
+  "description": "Landing page da Zowsky, software house especializada em desenvolvimento de websites, landing pages de alta conversão e automações sob medida com n8n.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
